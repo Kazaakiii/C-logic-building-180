@@ -1,8 +1,3 @@
-/*
- * Program 022: Square and cube of a number
- * Topic  : Basics: input/output, variables, operators, formulas
- * Build  : gcc -Wall -o square_and_cube 022_square_and_cube.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
