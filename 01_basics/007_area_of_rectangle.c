@@ -1,8 +1,3 @@
-/*
- * Program 007: Area and perimeter of a rectangle
- * Topic  : Basics: input/output, variables, operators, formulas
- * Build  : gcc -Wall -o area_of_rectangle 007_area_of_rectangle.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
