@@ -1,8 +1,3 @@
-/*
- * Program 067: Palindrome number check
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o palindrome_number 067_palindrome_number.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

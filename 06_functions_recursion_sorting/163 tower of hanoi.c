@@ -1,8 +1,3 @@
-/*
- * Program 163: Tower of Hanoi
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o tower_of_hanoi 163_tower_of_hanoi.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

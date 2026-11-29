@@ -1,8 +1,3 @@
-/*
- * Program 138: Palindrome string check
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o palindrome_string 138_palindrome_string.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

@@ -1,8 +1,3 @@
-/*
- * Program 180: Calculator using function pointers
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o function_pointer_calculator 180_function_pointer_calculator.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

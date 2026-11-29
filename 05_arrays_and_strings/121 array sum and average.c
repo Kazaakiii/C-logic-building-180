@@ -1,8 +1,3 @@
-/*
- * Program 121: Sum and average of array elements
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o array_sum_and_average 121_array_sum_and_average.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

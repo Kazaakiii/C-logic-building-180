@@ -1,8 +1,3 @@
-/*
- * Program 059: Quadrant of a point
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o quadrant_of_point 059_quadrant_of_point.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

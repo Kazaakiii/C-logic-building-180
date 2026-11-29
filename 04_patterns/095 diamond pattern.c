@@ -1,8 +1,3 @@
-/*
- * Program 095: Diamond of stars
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o diamond_pattern 095_diamond_pattern.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

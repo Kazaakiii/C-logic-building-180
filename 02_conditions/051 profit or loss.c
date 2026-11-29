@@ -1,8 +1,3 @@
-/*
- * Program 051: Profit or loss from cost and selling price
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o profit_or_loss 051_profit_or_loss.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

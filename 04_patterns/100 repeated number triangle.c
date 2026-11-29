@@ -1,8 +1,3 @@
-/*
- * Program 100: Triangle where row i repeats the number i
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o repeated_number_triangle 100_repeated_number_triangle.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

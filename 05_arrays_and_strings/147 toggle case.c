@@ -1,8 +1,3 @@
-/*
- * Program 147: Toggle the case of every letter
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o toggle_case 147_toggle_case.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

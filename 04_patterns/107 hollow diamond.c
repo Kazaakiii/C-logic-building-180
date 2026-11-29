@@ -1,8 +1,3 @@
-/*
- * Program 107: Hollow diamond
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o hollow_diamond 107_hollow_diamond.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

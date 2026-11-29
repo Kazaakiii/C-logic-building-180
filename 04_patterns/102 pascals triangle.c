@@ -1,8 +1,3 @@
-/*
- * Program 102: Pascal's triangle
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o pascals_triangle 102_pascals_triangle.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

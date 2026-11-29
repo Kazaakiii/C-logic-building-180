@@ -1,8 +1,3 @@
-/*
- * Program 088: Series e^x = 1 + x + x^2/2! + ...
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o series_sum_e_to_x 088_series_sum_e_to_x.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

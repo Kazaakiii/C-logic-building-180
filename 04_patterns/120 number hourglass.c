@@ -1,8 +1,3 @@
-/*
- * Program 120: Hourglass of numbers
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o number_hourglass 120_number_hourglass.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

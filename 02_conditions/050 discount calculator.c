@@ -1,8 +1,3 @@
-/*
- * Program 050: Discount based on purchase amount
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o discount_calculator 050_discount_calculator.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

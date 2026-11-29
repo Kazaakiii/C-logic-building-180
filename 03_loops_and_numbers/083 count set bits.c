@@ -1,8 +1,3 @@
-/*
- * Program 083: Count set bits (1s) in a number
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o count_set_bits 083_count_set_bits.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

@@ -1,8 +1,3 @@
-/*
- * Program 056: Largest of four numbers using nested if
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o largest_of_four_nested_if 056_largest_of_four_nested_if.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

@@ -1,8 +1,3 @@
-/*
- * Program 135: Sum of the diagonals of a square matrix
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o matrix_diagonal_sum 135_matrix_diagonal_sum.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

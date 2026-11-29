@@ -1,8 +1,3 @@
-/*
- * Program 137: Reverse a string
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o reverse_string 137_reverse_string.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

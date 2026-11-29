@@ -1,8 +1,3 @@
-/*
- * Program 167: Merge sort
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o merge_sort 167_merge_sort.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

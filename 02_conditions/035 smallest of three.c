@@ -1,8 +1,3 @@
-/*
- * Program 035: Smallest of three numbers
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o smallest_of_three 035_smallest_of_three.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

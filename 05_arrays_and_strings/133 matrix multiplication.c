@@ -1,8 +1,3 @@
-/*
- * Program 133: Multiply two matrices
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o matrix_multiplication 133_matrix_multiplication.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

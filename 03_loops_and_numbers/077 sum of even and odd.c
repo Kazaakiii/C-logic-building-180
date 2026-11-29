@@ -1,8 +1,3 @@
-/*
- * Program 077: Sum of even and odd numbers up to N
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o sum_of_even_and_odd 077_sum_of_even_and_odd.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

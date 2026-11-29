@@ -1,8 +1,3 @@
-/*
- * Program 160: Reverse a string using recursion
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o reverse_string_recursion 160_reverse_string_recursion.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

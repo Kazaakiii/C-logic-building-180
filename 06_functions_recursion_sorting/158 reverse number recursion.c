@@ -1,8 +1,3 @@
-/*
- * Program 158: Reverse a number using recursion
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o reverse_number_recursion 158_reverse_number_recursion.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

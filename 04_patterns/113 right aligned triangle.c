@@ -1,8 +1,3 @@
-/*
- * Program 113: Right aligned triangle
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o right_aligned_triangle 113_right_aligned_triangle.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

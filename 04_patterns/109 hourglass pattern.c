@@ -1,8 +1,3 @@
-/*
- * Program 109: Hourglass of stars
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o hourglass_pattern 109_hourglass_pattern.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

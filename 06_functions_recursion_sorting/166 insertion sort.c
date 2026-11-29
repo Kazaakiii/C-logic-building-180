@@ -1,8 +1,3 @@
-/*
- * Program 166: Insertion sort
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o insertion_sort 166_insertion_sort.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

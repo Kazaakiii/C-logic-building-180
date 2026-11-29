@@ -1,8 +1,3 @@
-/*
- * Program 173: Structure holding student details
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o structure_student 173_structure_student.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

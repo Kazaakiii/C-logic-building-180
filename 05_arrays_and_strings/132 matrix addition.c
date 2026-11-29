@@ -1,8 +1,3 @@
-/*
- * Program 132: Add two matrices
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o matrix_addition 132_matrix_addition.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

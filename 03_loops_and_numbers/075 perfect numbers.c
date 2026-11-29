@@ -1,8 +1,3 @@
-/*
- * Program 075: Perfect numbers up to 10000
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o perfect_numbers 075_perfect_numbers.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

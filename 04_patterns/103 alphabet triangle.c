@@ -1,8 +1,3 @@
-/*
- * Program 103: Triangle of alphabets
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o alphabet_triangle 103_alphabet_triangle.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

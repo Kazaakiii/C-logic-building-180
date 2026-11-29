@@ -1,8 +1,3 @@
-/*
- * Program 172: Traverse an array using a pointer
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o pointer_array_traversal 172_pointer_array_traversal.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

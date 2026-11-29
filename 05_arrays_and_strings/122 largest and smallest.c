@@ -1,8 +1,3 @@
-/*
- * Program 122: Largest and smallest element of an array
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o largest_and_smallest 122_largest_and_smallest.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

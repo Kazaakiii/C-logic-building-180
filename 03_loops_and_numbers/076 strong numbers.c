@@ -1,8 +1,3 @@
-/*
- * Program 076: Strong numbers (sum of digit factorials) up to 1000
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o strong_numbers 076_strong_numbers.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

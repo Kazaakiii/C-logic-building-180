@@ -1,8 +1,3 @@
-/*
- * Program 061: Sum of the first N natural numbers
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o sum_of_first_n 061_sum_of_first_n.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

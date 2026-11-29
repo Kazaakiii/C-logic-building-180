@@ -1,8 +1,3 @@
-/*
- * Program 157: GCD using recursion
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o gcd_recursion 157_gcd_recursion.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

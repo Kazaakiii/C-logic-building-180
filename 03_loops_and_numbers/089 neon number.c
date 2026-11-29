@@ -1,8 +1,3 @@
-/*
- * Program 089: Neon numbers up to 10000
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o neon_number 089_neon_number.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

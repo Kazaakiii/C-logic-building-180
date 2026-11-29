@@ -1,8 +1,3 @@
-/*
- * Program 106: Number pyramid (1 2 3 2 1)
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o number_pyramid 106_number_pyramid.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

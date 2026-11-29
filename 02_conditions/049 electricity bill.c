@@ -1,8 +1,3 @@
-/*
- * Program 049: Electricity bill using unit slabs
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o electricity_bill 049_electricity_bill.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

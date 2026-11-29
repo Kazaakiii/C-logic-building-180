@@ -1,8 +1,3 @@
-/*
- * Program 104: Pyramid of alphabets
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o alphabet_pyramid 104_alphabet_pyramid.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

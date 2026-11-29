@@ -1,8 +1,3 @@
-/*
- * Program 037: Check vowel or consonant
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o vowel_or_consonant 037_vowel_or_consonant.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

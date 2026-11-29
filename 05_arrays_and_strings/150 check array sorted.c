@@ -1,8 +1,3 @@
-/*
- * Program 150: Check whether an array is sorted
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o check_array_sorted 150_check_array_sorted.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

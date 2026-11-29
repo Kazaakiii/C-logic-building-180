@@ -1,8 +1,3 @@
-/*
- * Program 071: First 15 Fibonacci numbers
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o fibonacci_series 071_fibonacci_series.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

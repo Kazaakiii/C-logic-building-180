@@ -1,8 +1,3 @@
-/*
- * Program 086: Sum of squares of the first N numbers
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o sum_of_squares 086_sum_of_squares.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

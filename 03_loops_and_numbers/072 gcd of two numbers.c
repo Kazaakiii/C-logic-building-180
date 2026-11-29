@@ -1,8 +1,3 @@
-/*
- * Program 072: GCD using the Euclidean algorithm
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o gcd_of_two_numbers 072_gcd_of_two_numbers.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

@@ -1,8 +1,3 @@
-/*
- * Program 179: Macros with parameters
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o macros_demo 179_macros_demo.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

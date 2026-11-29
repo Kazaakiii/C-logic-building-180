@@ -1,8 +1,3 @@
-/*
- * Program 081: Convert decimal to octal
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o decimal_to_octal 081_decimal_to_octal.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

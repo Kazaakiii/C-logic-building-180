@@ -1,8 +1,3 @@
-/*
- * Program 082: Convert decimal to hexadecimal
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o decimal_to_hexadecimal 082_decimal_to_hexadecimal.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

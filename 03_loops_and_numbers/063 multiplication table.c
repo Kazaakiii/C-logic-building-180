@@ -1,8 +1,3 @@
-/*
- * Program 063: Multiplication table
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o multiplication_table 063_multiplication_table.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

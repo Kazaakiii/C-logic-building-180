@@ -1,8 +1,3 @@
-/*
- * Program 154: Fibonacci using recursion
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o fibonacci_recursion 154_fibonacci_recursion.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

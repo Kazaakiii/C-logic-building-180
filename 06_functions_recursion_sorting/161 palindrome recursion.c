@@ -1,8 +1,3 @@
-/*
- * Program 161: Palindrome check using recursion
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o palindrome_recursion 161_palindrome_recursion.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

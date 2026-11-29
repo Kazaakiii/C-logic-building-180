@@ -1,8 +1,3 @@
-/*
- * Program 149: Copy one string into another manually
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o copy_string 149_copy_string.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

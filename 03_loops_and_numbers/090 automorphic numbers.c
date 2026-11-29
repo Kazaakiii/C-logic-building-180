@@ -1,8 +1,3 @@
-/*
- * Program 090: Automorphic numbers up to 1000
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o automorphic_numbers 090_automorphic_numbers.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

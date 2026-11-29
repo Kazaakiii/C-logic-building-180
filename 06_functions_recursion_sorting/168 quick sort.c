@@ -1,8 +1,3 @@
-/*
- * Program 168: Quick sort
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o quick_sort 168_quick_sort.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

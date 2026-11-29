@@ -1,8 +1,3 @@
-/*
- * Program 116: Diamond made of numbers
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o number_diamond 116_number_diamond.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

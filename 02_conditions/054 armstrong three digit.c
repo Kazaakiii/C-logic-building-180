@@ -1,8 +1,3 @@
-/*
- * Program 054: Armstrong check for a three digit number
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o armstrong_three_digit 054_armstrong_three_digit.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

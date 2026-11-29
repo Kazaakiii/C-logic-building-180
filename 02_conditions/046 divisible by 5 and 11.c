@@ -1,8 +1,3 @@
-/*
- * Program 046: Check divisibility by 5 and 11
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o divisible_by_5_and_11 046_divisible_by_5_and_11.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

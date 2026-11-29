@@ -1,8 +1,3 @@
-/*
- * Program 134: Transpose of a matrix
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o matrix_transpose 134_matrix_transpose.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

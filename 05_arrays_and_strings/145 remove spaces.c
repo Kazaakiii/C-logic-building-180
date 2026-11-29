@@ -1,8 +1,3 @@
-/*
- * Program 145: Remove all spaces from a string
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o remove_spaces 145_remove_spaces.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

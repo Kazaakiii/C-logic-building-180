@@ -1,8 +1,3 @@
-/*
- * Program 045: Roots of a quadratic equation
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o quadratic_roots 045_quadratic_roots.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

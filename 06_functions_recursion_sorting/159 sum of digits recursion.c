@@ -1,8 +1,3 @@
-/*
- * Program 159: Sum of digits using recursion
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o sum_of_digits_recursion 159_sum_of_digits_recursion.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

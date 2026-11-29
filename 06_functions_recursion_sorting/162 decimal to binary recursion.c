@@ -1,8 +1,3 @@
-/*
- * Program 162: Decimal to binary using recursion
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o decimal_to_binary_recursion 162_decimal_to_binary_recursion.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

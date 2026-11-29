@@ -1,8 +1,3 @@
-/*
- * Program 110: Checkerboard
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o checkerboard_pattern 110_checkerboard_pattern.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

@@ -1,8 +1,3 @@
-/*
- * Program 117: Inverted number pyramid
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o inverted_number_pyramid 117_inverted_number_pyramid.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

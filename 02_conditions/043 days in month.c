@@ -1,8 +1,3 @@
-/*
- * Program 043: Number of days in a month
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o days_in_month 043_days_in_month.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

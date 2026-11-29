@@ -1,8 +1,3 @@
-/*
- * Program 048: BMI and its category
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o bmi_category 048_bmi_category.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

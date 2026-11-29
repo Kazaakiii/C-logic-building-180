@@ -1,8 +1,3 @@
-/*
- * Program 087: Sum of the harmonic series
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o harmonic_series 087_harmonic_series.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

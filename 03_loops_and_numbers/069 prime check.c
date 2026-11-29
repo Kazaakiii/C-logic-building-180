@@ -1,8 +1,3 @@
-/*
- * Program 069: Check whether a number is prime
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o prime_check 069_prime_check.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

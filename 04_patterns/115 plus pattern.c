@@ -1,8 +1,3 @@
-/*
- * Program 115: Plus pattern
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o plus_pattern 115_plus_pattern.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

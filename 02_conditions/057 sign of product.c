@@ -1,8 +1,3 @@
-/*
- * Program 057: Sign of a product without multiplying
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o sign_of_product 057_sign_of_product.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

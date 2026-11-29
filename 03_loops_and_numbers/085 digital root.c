@@ -1,8 +1,3 @@
-/*
- * Program 085: Digital root of a number
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o digital_root 085_digital_root.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

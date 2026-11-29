@@ -1,8 +1,3 @@
-/*
- * Program 047: Classify characters as upper, lower, digit or special
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o character_type 047_character_type.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

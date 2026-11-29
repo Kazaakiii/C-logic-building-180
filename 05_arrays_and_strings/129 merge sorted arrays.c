@@ -1,8 +1,3 @@
-/*
- * Program 129: Merge two sorted arrays
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o merge_sorted_arrays 129_merge_sorted_arrays.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

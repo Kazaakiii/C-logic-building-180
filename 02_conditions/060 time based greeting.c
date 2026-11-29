@@ -1,8 +1,3 @@
-/*
- * Program 060: Greeting from the hour of the day
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o time_based_greeting 060_time_based_greeting.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

@@ -1,8 +1,3 @@
-/*
- * Program 165: Selection sort
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o selection_sort 165_selection_sort.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

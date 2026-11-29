@@ -1,8 +1,3 @@
-/*
- * Program 042: Day name from a number using switch
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o day_name_switch 042_day_name_switch.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

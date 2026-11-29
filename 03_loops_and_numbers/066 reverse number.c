@@ -1,8 +1,3 @@
-/*
- * Program 066: Reverse a number
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o reverse_number 066_reverse_number.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

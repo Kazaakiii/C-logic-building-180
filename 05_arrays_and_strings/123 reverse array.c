@@ -1,8 +1,3 @@
-/*
- * Program 123: Reverse an array
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o reverse_array 123_reverse_array.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

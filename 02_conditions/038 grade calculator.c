@@ -1,8 +1,3 @@
-/*
- * Program 038: Grade from marks using else-if ladder
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o grade_calculator 038_grade_calculator.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

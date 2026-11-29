@@ -1,8 +1,3 @@
-/*
- * Program 040: Check whether three sides form a triangle
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o triangle_validity 040_triangle_validity.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

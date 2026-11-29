@@ -1,8 +1,3 @@
-/*
- * Program 175: Union shares memory between members
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o union_demo 175_union_demo.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

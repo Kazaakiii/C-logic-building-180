@@ -1,8 +1,3 @@
-/*
- * Program 170: Pass an array to a function
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o pass_array_to_function 170_pass_array_to_function.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

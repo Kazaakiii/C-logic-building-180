@@ -1,8 +1,3 @@
-/*
- * Program 128: Remove duplicate elements
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o remove_duplicates 128_remove_duplicates.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

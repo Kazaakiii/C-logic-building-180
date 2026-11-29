@@ -1,8 +1,3 @@
-/*
- * Program 130: Frequency of each element
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o frequency_of_elements 130_frequency_of_elements.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

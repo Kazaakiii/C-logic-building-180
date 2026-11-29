@@ -1,8 +1,3 @@
-/*
- * Program 164: Bubble sort
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o bubble_sort 164_bubble_sort.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

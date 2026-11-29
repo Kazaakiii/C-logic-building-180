@@ -1,8 +1,3 @@
-/*
- * Program 153: Factorial using recursion
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o factorial_recursion 153_factorial_recursion.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

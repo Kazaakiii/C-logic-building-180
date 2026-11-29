@@ -1,8 +1,3 @@
-/*
- * Program 152: Prime check using a function
- * Topic  : Functions, recursion, sorting, pointers, structs
- * Build  : gcc -Wall -o function_is_prime 152_function_is_prime.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

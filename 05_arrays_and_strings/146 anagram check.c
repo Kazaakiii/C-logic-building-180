@@ -1,8 +1,3 @@
-/*
- * Program 146: Check whether two strings are anagrams
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o anagram_check 146_anagram_check.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

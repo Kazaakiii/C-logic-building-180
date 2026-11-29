@@ -1,8 +1,3 @@
-/*
- * Program 080: Convert decimal to binary
- * Topic  : Loops and number logic
- * Build  : gcc -Wall -o decimal_to_binary 080_decimal_to_binary.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

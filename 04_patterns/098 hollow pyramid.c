@@ -1,8 +1,3 @@
-/*
- * Program 098: Hollow pyramid
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o hollow_pyramid 098_hollow_pyramid.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

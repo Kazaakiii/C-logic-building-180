@@ -1,8 +1,3 @@
-/*
- * Program 126: Linear search
- * Topic  : Arrays, matrices and strings
- * Build  : gcc -Wall -o linear_search 126_linear_search.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

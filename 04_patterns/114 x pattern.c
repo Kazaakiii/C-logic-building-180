@@ -1,8 +1,3 @@
-/*
- * Program 114: X pattern
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o x_pattern 114_x_pattern.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

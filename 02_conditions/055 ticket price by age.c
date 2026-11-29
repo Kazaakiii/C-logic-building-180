@@ -1,8 +1,3 @@
-/*
- * Program 055: Ticket price depending on age
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o ticket_price_by_age 055_ticket_price_by_age.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

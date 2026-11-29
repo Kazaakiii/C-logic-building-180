@@ -1,8 +1,3 @@
-/*
- * Program 101: Floyd's triangle
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o floyds_triangle 101_floyds_triangle.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

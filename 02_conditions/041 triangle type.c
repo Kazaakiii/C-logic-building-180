@@ -1,8 +1,3 @@
-/*
- * Program 041: Equilateral, isosceles or scalene
- * Topic  : Conditions: if-else, nested if, switch
- * Build  : gcc -Wall -o triangle_type 041_triangle_type.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

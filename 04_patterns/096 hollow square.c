@@ -1,8 +1,3 @@
-/*
- * Program 096: Hollow square
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o hollow_square 096_hollow_square.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

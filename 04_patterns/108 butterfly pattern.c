@@ -1,8 +1,3 @@
-/*
- * Program 108: Butterfly pattern
- * Topic  : Star, number and alphabet patterns
- * Build  : gcc -Wall -o butterfly_pattern 108_butterfly_pattern.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
