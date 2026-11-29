@@ -1,8 +1,3 @@
-/*
- * Program 028: First and last digit of a number
- * Topic  : Basics: input/output, variables, operators, formulas
- * Build  : gcc -Wall -o first_and_last_digit 028_first_and_last_digit.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
