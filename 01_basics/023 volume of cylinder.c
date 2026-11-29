@@ -1,8 +1,3 @@
-/*
- * Program 023: Volume of a cylinder
- * Topic  : Basics: input/output, variables, operators, formulas
- * Build  : gcc -Wall -o volume_of_cylinder 023_volume_of_cylinder.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
