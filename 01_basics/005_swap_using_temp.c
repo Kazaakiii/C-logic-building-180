@@ -1,8 +1,3 @@
-/*
- * Program 005: Swap two numbers using a temporary variable
- * Topic  : Basics: input/output, variables, operators, formulas
- * Build  : gcc -Wall -o swap_using_temp 005_swap_using_temp.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
