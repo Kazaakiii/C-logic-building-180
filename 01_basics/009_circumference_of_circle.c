@@ -1,8 +1,3 @@
-/*
- * Program 009: Circumference of a circle
- * Topic  : Basics: input/output, variables, operators, formulas
- * Build  : gcc -Wall -o circumference_of_circle 009_circumference_of_circle.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
