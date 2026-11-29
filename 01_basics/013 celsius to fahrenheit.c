@@ -1,8 +1,3 @@
-/*
- * Program 013: Convert Celsius to Fahrenheit
- * Topic  : Basics: input/output, variables, operators, formulas
- * Build  : gcc -Wall -o celsius_to_fahrenheit 013_celsius_to_fahrenheit.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
