@@ -1,8 +1,3 @@
-/*
- * Program 026: Swap the digits of a two digit number
- * Topic  : Basics: input/output, variables, operators, formulas
- * Build  : gcc -Wall -o swap_digits_of_two_digit_number 026_swap_digits_of_two_digit_number.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
