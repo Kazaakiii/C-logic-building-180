@@ -1,8 +1,3 @@
-/*
- * Program 030: Convert days into years, weeks and days
- * Topic  : Basics: input/output, variables, operators, formulas
- * Build  : gcc -Wall -o days_to_years_weeks 030_days_to_years_weeks.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
