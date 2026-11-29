@@ -1,8 +1,3 @@
-/*
- * Program 012: Compound interest
- * Topic  : Basics: input/output, variables, operators, formulas
- * Build  : gcc -Wall -o compound_interest 012_compound_interest.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
