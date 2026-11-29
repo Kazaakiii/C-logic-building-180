@@ -1,8 +1,3 @@
-/*
- * Program 016: Convert seconds to hours, minutes and seconds
- * Topic  : Basics: input/output, variables, operators, formulas
- * Build  : gcc -Wall -o seconds_to_hms 016_seconds_to_hms.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
