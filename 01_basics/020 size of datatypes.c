@@ -1,8 +1,3 @@
-/*
- * Program 020: Size of the basic data types
- * Topic  : Basics: input/output, variables, operators, formulas
- * Build  : gcc -Wall -o size_of_datatypes 020_size_of_datatypes.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
