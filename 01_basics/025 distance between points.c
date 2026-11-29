@@ -1,8 +1,3 @@
-/*
- * Program 025: Distance between two points
- * Topic  : Basics: input/output, variables, operators, formulas
- * Build  : gcc -Wall -o distance_between_points 025_distance_between_points.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
