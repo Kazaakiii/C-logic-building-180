@@ -1,8 +1,3 @@
-/*
- * Program 011: Simple interest
- * Topic  : Basics: input/output, variables, operators, formulas
- * Build  : gcc -Wall -o simple_interest 011_simple_interest.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
