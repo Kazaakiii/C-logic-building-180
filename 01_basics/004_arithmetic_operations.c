@@ -1,8 +1,3 @@
-/*
- * Program 004: All basic arithmetic operations on two numbers
- * Topic  : Basics: input/output, variables, operators, formulas
- * Build  : gcc -Wall -o arithmetic_operations 004_arithmetic_operations.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
