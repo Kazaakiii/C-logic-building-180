@@ -1,8 +1,3 @@
-/*
- * Program 015: Convert kilometres to miles
- * Topic  : Basics: input/output, variables, operators, formulas
- * Build  : gcc -Wall -o km_to_miles 015_km_to_miles.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
