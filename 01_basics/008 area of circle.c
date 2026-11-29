@@ -1,8 +1,3 @@
-/*
- * Program 008: Area of a circle
- * Topic  : Basics: input/output, variables, operators, formulas
- * Build  : gcc -Wall -o area_of_circle 008_area_of_circle.c -lm
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
